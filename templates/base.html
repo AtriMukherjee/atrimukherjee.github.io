@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if path %}{{ title }} · {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
 <meta name="description" content="{{ description }}">
+<meta name="theme-color" content="#efe8d8">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:type" content="website">
@@ -27,7 +28,8 @@
 {% block main %}{% endblock %}
 </main>
 <footer>
-  <p>© {{ site.name }} · Last updated {{ updated }}</p>
+  <div class="folio" aria-hidden="true"><span class="folio-name">{{ label }}</span><span class="folio-rule"></span><span class="folio-no">{{ pageno }}</span></div>
+  <p class="legal">© {{ site.name }} · Last updated {{ updated }}</p>
 </footer>
 </body>
 </html>

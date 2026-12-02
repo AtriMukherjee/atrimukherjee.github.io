@@ -1,21 +1,12 @@
 {% extends "base.html" %}
 {% from "_macros.html" import authors %}
 {% block main %}
-<section class="intro">
-  <h1>{{ site.name }}</h1>
-  <p class="lead">{{ site.tagline }}</p>
-  {{ bio | safe }}
+<section class="spread">
+  <div class="small bio">{{ bio | safe }}</div>
+  <p class="display">{{ site.tagline }}</p>
 </section>
 
-<figure class="hero">
-  <picture>
-    <source srcset="{{ root }}images/{{ images.hero.file }}.webp" type="image/webp">
-    <img src="{{ root }}images/{{ images.hero.file }}.jpg" alt="{{ images.hero.alt }}" width="{{ images.hero.width }}" height="{{ images.hero.height }}">
-  </picture>
-  {% if images.hero.caption or images.hero.credit %}
-  <figcaption>{{ images.hero.caption }}{% if images.hero.credit %} · {{ images.hero.credit }}{% endif %}</figcaption>
-  {% endif %}
-</figure>
+<h1 class="wordmark" aria-label="{{ site.name }}">{% for ch in site.name %}{% if ch == " " %}<span class="sp" aria-hidden="true"></span>{% else %}<span aria-hidden="true" style="--i:{{ loop.index0 }}">{{ ch }}</span>{% endif %}{% endfor %}</h1>
 
 <section>
   <h2>Recently</h2>

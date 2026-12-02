@@ -240,7 +240,12 @@ def render():
     images = load_yaml(ROOT / "content/images.yml")
     md = markdown.Markdown(extensions=["fenced_code"])
     bio = md.convert((ROOT / "content/bio.md").read_text(encoding="utf-8"))
-    byo_html = markdown.markdown((ROOT / "content/byomkesh.md").read_text(encoding="utf-8"), extensions=["fenced_code"])
+    byo_text = (ROOT / "content/byomkesh.md").read_text(encoding="utf-8")
+    byo_sections = []
+    for chunk in re.split(r"(?m)^## ", byo_text):
+        if chunk.strip():
+            head, _, body = chunk.partition("\n")
+            byo_sections.append((head.strip(), markdown.markdown(body, extensions=["fenced_code"])))
 
     pubs = load_json("publications.json", {"groups": []})["groups"]
     # merge hand-written extras unless Zotero already has the title
@@ -271,13 +276,13 @@ def render():
                       trim_blocks=True, lstrip_blocks=True)
     ctx = dict(site=site, nav=[("Research", "research/"), ("Reading", "reading/"), ("Byomkesh", "byomkesh/"), ("Info", "info/")],
                updated=updated, images=images, bio=bio, interests=interests, cv=cv, pubs=pubs, reading=reading,
-               tags=tags, byo=byo, byo_html=byo_html, latest_pub=latest_pub, base_url=site["url"].rstrip("/"))
+               tags=tags, byo=byo, byo_sections=byo_sections, latest_pub=latest_pub, base_url=site["url"].rstrip("/"))
     pages = {
-        "index.html": ("home.html", dict(path="", title=site["name"], description=site["description"])),
-        "research/index.html": ("research.html", dict(path="research/", title="Research", description="Research interests, INEQNEWS project, publications and presentations.")),
-        "reading/index.html": ("reading.html", dict(path="reading/", title="Reading", description="What I am reading, from my Zotero library.")),
-        "byomkesh/index.html": ("byomkesh.html", dict(path="byomkesh/", title="Byomkesh", description="byomkesh, an R package that collects news article text for research.")),
-        "info/index.html": ("info.html", dict(path="info/", title="Info", description="Education, experience, awards, teaching, service, skills and contact.")),
+        "index.html": ("home.html", dict(path="", pageno=1, label=site["name"], title=site["name"], description=site["description"])),
+        "research/index.html": ("research.html", dict(path="research/", pageno=2, label="Research", title="Research", description="Research interests, INEQNEWS project, publications and presentations.")),
+        "reading/index.html": ("reading.html", dict(path="reading/", pageno=3, label="Reading", title="Reading", description="What I am reading, from my Zotero library.")),
+        "byomkesh/index.html": ("byomkesh.html", dict(path="byomkesh/", pageno=4, label="byomkesh", title="Byomkesh", description="byomkesh, an R package that collects news article text for research.")),
+        "info/index.html": ("info.html", dict(path="info/", pageno=5, label="Info", title="Info", description="Education, experience, awards, teaching, service, skills and contact.")),
     }
     if DIST.exists():
         shutil.rmtree(DIST)
