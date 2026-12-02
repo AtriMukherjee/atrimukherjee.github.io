@@ -278,7 +278,7 @@ def render():
                updated=updated, images=images, bio=bio, interests=interests, cv=cv, pubs=pubs, reading=reading,
                tags=tags, byo=byo, byo_sections=byo_sections, latest_pub=latest_pub, base_url=site["url"].rstrip("/"))
     pages = {
-        "index.html": ("home.html", dict(path="", pageno=1, label=site["name"], title=site["name"], description=site["description"])),
+        "index.html": ("home.html", dict(path="", pageno=1, label="Index", title=site["name"], description=site["description"])),
         "research/index.html": ("research.html", dict(path="research/", pageno=2, label="Research", title="Research", description="Research interests, INEQNEWS project, publications and presentations.")),
         "reading/index.html": ("reading.html", dict(path="reading/", pageno=3, label="Reading", title="Reading", description="What I am reading, from my Zotero library.")),
         "byomkesh/index.html": ("byomkesh.html", dict(path="byomkesh/", pageno=4, label="byomkesh", title="Byomkesh", description="byomkesh, an R package that collects news article text for research.")),

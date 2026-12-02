@@ -1,12 +1,18 @@
 {% extends "base.html" %}
 {% from "_macros.html" import authors %}
+{% from "_graphics.html" import typology, markets, capitals %}
 {% block main %}
 <section class="spread">
   <div class="small bio">{{ bio | safe }}</div>
-  <p class="display">{{ site.tagline }}</p>
+  <h1 class="display">{{ site.tagline }}</h1>
 </section>
 
-<h1 class="wordmark" aria-label="{{ site.name }}">{% for ch in site.name %}{% if ch == " " %}<span class="sp" aria-hidden="true"></span>{% else %}<span aria-hidden="true" style="--i:{{ loop.index0 }}">{{ ch }}</span>{% endif %}{% endfor %}</h1>
+{{ typology() }}
+
+<div class="figs-row">
+  {{ markets() }}
+  {{ capitals() }}
+</div>
 
 <section>
   <h2>Recently</h2>

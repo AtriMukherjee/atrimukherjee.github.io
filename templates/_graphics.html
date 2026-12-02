@@ -1,0 +1,48 @@
+{# Original abstract graphics. Illustrative only: they show no real people and no data. #}
+{% macro typology() %}
+{% set cells = [
+  ("a",0,0,0),("b",1,0,0),("c",0,1,0),("d",0,0,1),("a",1,1,0),("c",0,0,1),
+  ("b",0,1,1),("d",1,0,0),("a",0,0,0),("c",1,1,0),("b",0,0,1),("d",1,0,1)] %}
+<figure class="fig-wide">
+  <svg viewBox="0 0 600 300" role="img" aria-label="Abstract grid of twelve identical figures in different tints, each with a small difference such as a hat, a stripe or a bag.">
+    {% for bg, hat, stripe, bag in cells %}
+    {% set fg = "paper" if bg == "d" else "ink" %}
+    <g transform="translate({{ (loop.index0 % 6) * 100 }} {{ (loop.index0 // 6) * 150 }})">
+      <rect width="100" height="150" class="bg-{{ bg }}" stroke="#efe8d8" stroke-width="3"/>
+      <g class="fg-{{ fg }}">
+        <circle cx="50" cy="42" r="13"/>
+        <path d="M22 150 L28 82 Q50 66 72 82 L78 150 Z"/>
+        {% if hat %}<rect x="33" y="23" width="34" height="6"/>{% endif %}
+        {% if bag %}<circle cx="84" cy="118" r="8"/>{% endif %}
+      </g>
+      {% if stripe %}<rect x="26" y="108" width="48" height="7" class="bg-{{ bg }}"/>{% endif %}
+    </g>
+    {% endfor %}
+  </svg>
+  <figcaption>Fig. 1 Sameness and difference: an abstract typology (illustration)</figcaption>
+</figure>
+{% endmacro %}
+
+{% macro markets() %}
+<figure>
+  <ul class="tiles markets">
+    <li class="t-d"><span>Brazil</span><small>Global South</small></li>
+    <li class="t-d"><span>Chile</span><small>Global South</small></li>
+    <li class="t-b"><span>Spain</span><small>Global North</small></li>
+    <li class="t-b"><span>United Kingdom</span><small>Global North</small></li>
+  </ul>
+  <figcaption>Fig. 2 The four media markets of INEQNEWS</figcaption>
+</figure>
+{% endmacro %}
+
+{% macro capitals() %}
+<figure>
+  <ul class="tiles capitals">
+    <li class="t-c"><span>Economic</span></li>
+    <li class="t-b"><span>Institutionalised</span></li>
+    <li class="t-a"><span>Objectified</span></li>
+    <li class="t-d"><span>Embodied</span></li>
+  </ul>
+  <figcaption>Fig. 3 Economic capital alongside three forms of cultural capital (Bourdieu)</figcaption>
+</figure>
+{% endmacro %}
