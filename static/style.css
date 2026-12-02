@@ -1,11 +1,11 @@
-/* Swiss magazine: cream paper, one cobalt blue, Helvetica, big display type beside small narrow text,
+/* Swiss magazine: cream paper, one forest green, Helvetica, big display type beside small narrow text,
    hairline rules, figure captions and a folio line with a page number. No images required, no motion. */
 :root {
-  --paper: #efe8d8;
-  --ink: #2c5cc0;          /* 4.9:1 on the paper colour */
-  --tint-a: #c9cfdc;
-  --tint-b: #a3b2d4;
-  --tint-c: #7f98cf;
+  --paper: #ecebdf;
+  --ink: #1f4d3a;          /* 8.0:1 on the paper colour */
+  --tint-a: #cbd6c4;
+  --tint-b: #a3b9a1;
+  --tint-c: #7a9a80;
   --gap: clamp(1rem, 3vw, 2.5rem);
 }
 * { box-sizing: border-box; }
@@ -78,9 +78,9 @@ main > section:not(.spread) > *:not(h2) { grid-column: 1; max-width: 38rem; }
 .markets { grid-template-columns: repeat(4, 1fr); }
 .capitals { grid-template-columns: repeat(2, 1fr); }
 .capitals li { min-height: 4.1rem; }
-.tiles .t-a { background: var(--tint-a); color: #14306b; }
-.tiles .t-b { background: var(--tint-b); color: #14306b; }
-.tiles .t-c { background: var(--tint-c); color: #0f2557; }
+.tiles .t-a { background: var(--tint-a); color: #13301f; }
+.tiles .t-b { background: var(--tint-b); color: #13301f; }
+.tiles .t-c { background: var(--tint-c); color: #0d261a; }
 .tiles .t-d { background: var(--ink); color: var(--paper); }
 
 /* figures */
