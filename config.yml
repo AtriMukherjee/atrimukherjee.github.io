@@ -1,0 +1,51 @@
+# Site and Zotero mapping. Change values here, not in build.py.
+site:
+  name: Atri Mukherjee
+  url: https://atrimukherjee.github.io
+  tagline: PhD researcher in media and communication studies, working on social class and news use.
+  description: Atri Mukherjee is a PhD researcher at SMIT, Vrije Universiteit Brussel, studying social class and inequalities in news use (ERC project INEQNEWS).
+  email: atri.mukherjee@vub.be
+  office: SMIT, VUB, Brussels
+  links:
+    ORCID: https://orcid.org/0009-0002-4313-209X
+    LinkedIn: https://www.linkedin.com/in/atri-mukherjee-23049516b/
+    GitHub: https://github.com/AtriMukherjee
+  # Public CV file inside static/ (e.g. cv/CV_AtriMukherjee_public.pdf). Leave empty to hide the link.
+  # The private CV contains a phone number, postal address and student names: do not publish it as is.
+  cv_pdf: ""
+
+zotero:
+  my_name: {last: Mukherjee, first_initial: A}
+  show_abstracts: false
+
+  publications:
+    # An item counts as mine if ANY of these match.
+    collection: My publications
+    tag: own
+    match_author: true          # fallback: any creator named like my_name
+    types:                      # Zotero item type -> heading
+      journalArticle: Journal articles
+      conferencePaper: Conference papers
+      thesis: Theses
+      bookSection: Book chapters
+      book: Books
+      preprint: Preprints
+    open_access_tag: open-access   # PDF link shown only for items with this tag
+
+  reading:
+    current_collection: reading
+    current_tag: reading
+    recent_count: 15
+    private_tag: private
+    exclude_types: [attachment, note, annotation, webpage]
+    exclude_own: true
+
+  interests:
+    count: 12
+    months: 12
+    min_count: 2                 # a tag must appear on at least this many recent items
+    exclude_patterns: [" / "]    # drops publisher subject headings such as "Social Science / General"
+    exclude_tags: []
+
+github:
+  byomkesh_repo: AtriMukherjee/byomkesh

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_macros.html" import authors %}
+{% macro entry(i) %}
+<li>{{ authors(i.authors) }}{% if i.year %} ({{ i.year }}){% endif %}. {% if i.url %}<a href="{{ i.url }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}.{% if i.venue %} <em>{{ i.venue }}</em>.{% endif %}</li>
+{% endmacro %}
+{% block main %}
+<h1>Reading</h1>
+<p class="note">Generated from my Zotero library. Only bibliographic details are shown.</p>
+
+{% if reading.current %}
+<section>
+  <h2>Currently reading</h2>
+  <ul class="plain">{% for i in reading.current %}{{ entry(i) }}{% endfor %}</ul>
+</section>
+{% endif %}
+
+<section>
+  <h2>Recently added</h2>
+  {% if reading.recent %}
+  <ul class="plain">{% for i in reading.recent %}{{ entry(i) }}{% endfor %}</ul>
+  {% else %}
+  <p>Nothing to show yet.</p>
+  {% endif %}
+</section>
+{% endblock %}

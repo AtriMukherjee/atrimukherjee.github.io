@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if path %}{{ title }} · {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ base_url }}/{{ path }}">
+<meta property="og:image" content="{{ base_url }}/images/{{ images.hero.file }}.jpg">
+<link rel="canonical" href="{{ base_url }}/{{ path }}">
+<link rel="stylesheet" href="{{ root }}style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="name" href="{{ root }}">{{ site.name }}</a>
+  <nav aria-label="Main">
+    {% for label, href in nav %}
+    <a href="{{ root }}{{ href }}"{% if href == path %} aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer>
+  <p>© {{ site.name }} · Last updated {{ updated }}</p>
+</footer>
+</body>
+</html>

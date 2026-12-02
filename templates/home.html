@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_macros.html" import authors %}
+{% block main %}
+<section class="intro">
+  <h1>{{ site.name }}</h1>
+  <p class="lead">{{ site.tagline }}</p>
+  {{ bio | safe }}
+</section>
+
+<figure class="hero">
+  <picture>
+    <source srcset="{{ root }}images/{{ images.hero.file }}.webp" type="image/webp">
+    <img src="{{ root }}images/{{ images.hero.file }}.jpg" alt="{{ images.hero.alt }}" width="{{ images.hero.width }}" height="{{ images.hero.height }}">
+  </picture>
+  {% if images.hero.caption or images.hero.credit %}
+  <figcaption>{{ images.hero.caption }}{% if images.hero.credit %} · {{ images.hero.credit }}{% endif %}</figcaption>
+  {% endif %}
+</figure>
+
+<section>
+  <h2>Recently</h2>
+  <ul class="plain">
+    {% if latest_pub %}
+    <li><span class="label">Latest publication</span>
+      {{ authors(latest_pub.authors) }} ({{ latest_pub.year }}). {% if latest_pub.url %}<a href="{{ latest_pub.url }}">{{ latest_pub.title }}</a>{% else %}{{ latest_pub.title }}{% endif %}.
+      {% if latest_pub.venue %}<em>{{ latest_pub.venue }}</em>.{% endif %}</li>
+    {% endif %}
+    {% set now_reading = reading.current[:1] or reading.recent[:1] %}
+    {% if now_reading %}
+    <li><span class="label">{{ "Reading now" if reading.current else "Latest in my library" }}</span>
+      {{ now_reading[0].title }}{% if now_reading[0].authors %}, {{ now_reading[0].authors | map(attribute="name") | join("; ") }}{% endif %}{% if now_reading[0].year %} ({{ now_reading[0].year }}){% endif %}. <a href="{{ root }}reading/">More reading</a></li>
+    {% endif %}
+  </ul>
+</section>
+{% endblock %}

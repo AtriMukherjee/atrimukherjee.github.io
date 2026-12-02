@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "_macros.html" import rows %}
+{% block main %}
+<h1>Info</h1>
+
+<section>
+  <h2>Contact</h2>
+  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{{ site.office }}</p>
+  <p>{% for name, url in site.links.items() %}<a href="{{ url }}">{{ name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+  {% if site.cv_pdf %}<p><a href="{{ root }}{{ site.cv_pdf }}">CV (PDF)</a></p>{% endif %}
+  <p>References are available on request.</p>
+</section>
+
+<section><h2>Education</h2>{{ rows(cv.education) }}</section>
+
+<section>
+  <h2>Experience</h2>
+  {% for g in cv.experience %}
+  <h3>{{ g.heading }}</h3>
+  {{ rows(g["items"]) }}
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Awards</h2>
+  {% for a in cv.awards %}<div class="row"><div class="when">{{ a.when }}</div><div class="what"><p>{{ a.text }}</p></div></div>{% endfor %}
+</section>
+
+<section>
+  <h2>Teaching and supervision</h2>
+  <ul>{% for t in cv.teaching %}<li>{{ t }}</li>{% endfor %}</ul>
+</section>
+
+<section><h2>Academic service</h2>{{ rows(cv.service) }}</section>
+
+<section>
+  <h2>Training</h2>
+  <ul>{% for t in cv.training %}<li>{{ t }}</li>{% endfor %}</ul>
+</section>
+
+<section>
+  <h2>Skills and languages</h2>
+  <p><span class="label">Languages</span> {{ cv.skills.languages | join(", ") }}</p>
+  <p><span class="label">Software</span> {{ cv.skills.software | join(", ") }}</p>
+  <p><span class="label">Methods</span> {{ cv.skills.methods | join(", ") }}</p>
+</section>
+{% endblock %}

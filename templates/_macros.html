@@ -1,0 +1,21 @@
+{% macro authors(list) -%}
+{%- for a in list -%}{% if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif %}{% if not loop.last %}{% if loop.revindex == 2 %}, &amp; {% else %}, {% endif %}{% endif %}{%- endfor -%}
+{%- endmacro %}
+
+{% macro ref(i) -%}
+<p class="ref">{{ authors(i.authors) }}{% if i.year %} ({{ i.year }}){% endif %}. {{ i.title }}.{% if i.venue %} <em>{{ i.venue }}</em>.{% endif %}
+{% if i.doi %} <a href="https://doi.org/{{ i.doi }}">doi:{{ i.doi }}</a>{% elif i.url %} <a href="{{ i.url }}">Link</a>{% endif %}
+{% if i.pdf %} · <a href="{{ i.pdf }}">PDF</a>{% endif %}</p>
+{%- endmacro %}
+
+{% macro rows(items) -%}
+{% for it in items %}
+<div class="row">
+  <div class="when">{{ it.when }}</div>
+  <div class="what">
+    <p><strong>{{ it.title }}</strong>{% if it.place %}<br>{{ it.place }}{% endif %}</p>
+    {% if it.notes %}<ul>{% for n in it.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+</div>
+{% endfor %}
+{%- endmacro %}

@@ -1,0 +1,35 @@
+# Hand-written research interests (from the CV). Never overwritten by Zotero.
+summary: >-
+  Social class in political news use and in broader media use; the class aesthetics of news use;
+  and the social distinctions drawn through political news use, including how the traits of an
+  "informed, politically active citizen" are used to draw lines between and within social groups.
+themes:
+  - "Class as a multidimensional concept: economic resources alongside institutionalised, objectified and embodied cultural capital (Bourdieu)"
+  - Interest in, consumption of, and channels for political news, and the benefits people perceive in using it
+  - Media use and the perception of social mobility and stratification among young people
+  - Digital inequalities in political news use (first-, second- and third-level)
+theory: Bourdieu, Weber, and neo-Marxist (Gramscian) approaches to media and class.
+methods: Mixed methods and computational methods, with qualitative and quantitative designs.
+project:
+  name: INEQNEWS
+  text: >-
+    ERC Starting Grant project led by Antonis Kalogeropoulos. It aims to identify, theorise and
+    reduce first-, second- and third-level digital inequalities in political news use, through
+    comparative statistical analysis of people in different social positions across four media
+    markets: Brazil and Chile (Global South), Spain and the United Kingdom (Global North).
+# Work in progress is hidden until approved. Add items here when you want them shown.
+in_progress: []
+presentations:
+  - year: "2026"
+    text: "Mukherjee, A., Kalogeropoulos, A., Tabor, C. D., & Rossini, P. Beyond Economic Capital? Class Inequalities in High-Choice News Environments. Journalism Studies Division Top Papers Session, ICA 2026, Cape Town."
+  - year: "2023"
+    text: "Master's thesis defence, KU Leuven (Tale of Two Simplicities)."
+  - year: "2022"
+    text: "New Romancer: Extensions of Self-Presentation in the Dating Metaverse. Digital Media and Society Symposium, KU Leuven."
+# Publications that are not in Zotero. The Zotero library wins whenever a title appears in both.
+extra_publications:
+  - type: thesis
+    year: "2023"
+    authors: "Mukherjee, A."
+    title: "Tale of Two Simplicities: Exploring Social Media Influencers as Political Simplifiers, and its Effects on Adolescents' Internal Political Efficacy, Political Cynicism & Political Engagement"
+    venue: "Master's thesis, KU Leuven (cum laude)"

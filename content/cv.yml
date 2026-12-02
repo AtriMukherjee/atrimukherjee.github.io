@@ -1,0 +1,120 @@
+# Static CV content for the Info page. Source: CV_AtriMukherjee.pdf.
+# Left out on purpose (privacy): phone number, postal address, names of supervised and examined students,
+# thesis defence panel, referee contact details.
+education:
+  - when: "2023–2028"
+    title: "Ph.D. Media and Communication Studies (expected January 2028)"
+    place: "Vrije Universiteit Brussel, Belgium"
+    notes:
+      - "Faculty of Economic and Social Sciences and Solvay Business School; SMIT, imec"
+      - "VUB Doctoral Fellowship (100%), within the ERC-StG project INEQNEWS"
+      - "Supervisors: Antonis Kalogeropoulos (promotor), Patrícia Rossini, Ike Picone"
+  - when: "2022–2023"
+    title: "M.Sc. Communication Sciences: Digital Media and Society, cum laude"
+    place: "KU Leuven, Belgium"
+    notes:
+      - "Awarded 14 September 2023"
+      - "Thesis: Tale of Two Simplicities: Exploring Social Media Influencers as Political Simplifiers, and its Effects on Adolescents' Internal Political Efficacy, Political Cynicism & Political Engagement"
+  - when: "2019–2022"
+    title: "B.A. Journalism, Psychology and English"
+    place: "CHRIST (Deemed to be) University, India"
+    notes: ["CGPA: First Class"]
+
+experience:
+  - heading: Research
+    items:
+      - when: "2023–"
+        title: "Doctoral Researcher"
+        place: "SMIT (NUSE unit), imec, Vrije Universiteit Brussel"
+        notes:
+          - "ERC Starting Grant project INEQNEWS, led by Antonis Kalogeropoulos"
+          - "Comparative statistical analysis of political news use among people in different social positions across four media markets"
+      - when: "2023"
+        title: "Student Coder, ERC-funded project"
+        place: "KU Leuven"
+        notes:
+          - "Qualitatively coded meritocratic frames in the music lyrics of artists from more than 25 countries"
+          - "Identified and coded over 1,200 music artists by country, ethnicity and gender; built the accompanying codebook; intercoder reliability above 0.80"
+      - when: "2021"
+        title: "Research Assistant"
+        place: "CHRIST (Deemed to be) University"
+        notes:
+          - "Wrote two research proposals using Actor-Network Theory on digital civics in a participatory news ecosystem; compiled literature repositories"
+  - heading: Policy
+    items:
+      - when: "2021"
+        title: "Policy Research Intern"
+        place: "Centre for Communication Governance, NLU Delhi"
+        notes:
+          - "Secondary research on privacy laws and their relationship to freedom of speech and expression, focusing on Kenya and India"
+          - "Fact-checked Freedom House's Freedom on the Net report on India (2020) against Indian media reporting"
+          - "Supported work on EU and US approaches to AI regulation, and on data anonymisation frameworks in South Korea"
+      - when: "2021"
+        title: "Policy in Action Fellow"
+        place: "Young Leaders for Active Citizenship (YLAC), placement with the Rajya Sabha, Parliament of India"
+        notes:
+          - "Built a framework for qualitatively examining the productivity of State Legislative Assemblies across six Indian states"
+      - when: "2021"
+        title: "Research Intern"
+        place: "The Bastion"
+        notes: ["Interviewed policy researchers to sharpen analysis of India's data protection bills"]
+  - heading: Editorial and media
+    items:
+      - when: "2021"
+        title: "Editor of Public Policy"
+        place: "Youth Policy Review"
+        notes: ["Second-in-command of the policy section's publishing cycle: five articles a week, three editorial rounds per article, and regular mentoring of columnists"]
+      - when: "2020–2021"
+        title: "Staff Writer, Contributing Writer and Podcaster"
+        place: "inCulture"
+        notes: ["Four long-form articles on culture, music and politics, then a core-team role; designed the podcast This Week inCulture"]
+      - when: "2020–2021"
+        title: "Intern"
+        place: "People's Archive of Rural India (PARI)"
+        notes: ["Produced Instagram infographics and multimedia content for coverage of the Indian farmers' protests"]
+      - when: "2020–2021"
+        title: "SEO Intern"
+        place: "UPrint Image (remote)"
+        notes: []
+      - when: "2019–2021"
+        title: "Student Welfare Office and The Christite Newsletter"
+        place: "CHRIST University"
+        notes: ["Head of the Emcee Committee; as student reporter, helped launch the Christ University Press Club and moved the Christite Newsletter from two to four issues a year"]
+
+awards:
+  - {when: "2026", text: "Top Faculty Paper, Journalism Division, ICA26 (International Communication Association)"}
+  - {when: "2023–2028", text: "Doctoral Fellowship (100%), Vrije Universiteit Brussel, within the ERC-StG project INEQNEWS"}
+  - {when: "2023", text: "Cum laude, M.Sc. Communication Sciences, KU Leuven"}
+  - {when: "2021", text: "Policy in Action Fellowship, Young Leaders for Active Citizenship (YLAC)"}
+
+teaching:
+  - "Supervisor of four bachelor's theses in Social Sciences, Vrije Universiteit Brussel"
+  - "Member of the academic jury for five master's thesis defences"
+
+service:
+  - when: "2022–2023"
+    title: "Student Representative, M.Sc. Communication Sciences: Digital Media and Society"
+    place: "KU Leuven, Faculty of Social Sciences"
+    notes:
+      - "Liaison between the student body and the faculty; ran student feedback sessions to record expectations and proposed contributions to course materials"
+      - "Member of the programme's Steering Committee; proposed curriculum changes in bi-annual meetings"
+
+training:
+  - "U.S. Presidency, Populism and American Popular Culture"
+  - "Parliamentary Procedure and Practice"
+  - "Information Literacy and Paper Publication"
+
+skills:
+  languages:
+    - "English (native)"
+    - "Bengali (native)"
+    - "Hindi (native)"
+    - "Dutch (intermediate)"
+  software:
+    - "MAXQDA (expert)"
+    - "SPSS (advanced)"
+    - "R, LaTeX (intermediate)"
+  methods:
+    - "Qualitative methods (advanced)"
+    - "Quantitative methods (intermediate)"
+    - "Computational methods (beginner)"

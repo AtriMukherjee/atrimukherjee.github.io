@@ -1,0 +1,9 @@
+# Images shown on the site. Files live in static/images/ as <file>.webp and <file>.jpg.
+# Add photographer and source for every photograph; they are shown in the caption and listed in CREDITS.md.
+hero:
+  file: hero
+  alt: "Close-up of a plain, softly textured sheet of paper."
+  caption: "Paper texture"
+  credit: ""        # generated for this site, no third-party credit needed
+  width: 1800
+  height: 900

@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "heading": "Journal articles",
+      "items": [
+        {
+          "authors": [
+            {
+              "me": true,
+              "name": "Mukherjee, A."
+            },
+            {
+              "me": false,
+              "name": "Kalogeropoulos, A."
+            },
+            {
+              "me": false,
+              "name": "Tabor, C. D."
+            },
+            {
+              "me": false,
+              "name": "Rossini, P."
+            }
+          ],
+          "doi": "10.1177/14648849261508203",
+          "key": "YWDTKUAY",
+          "pdf": "",
+          "title": "Beyond socioeconomic status: Cultural capitals as class inequalities in high-choice news environments",
+          "type": "journalArticle",
+          "url": "https://doi.org/10.1177/14648849261508203",
+          "venue": "Journalism",
+          "year": "2026"
+        }
+      ]
+    }
+  ]
+}

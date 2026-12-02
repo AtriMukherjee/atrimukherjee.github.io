@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>byomkesh</h1>
+<p class="lead">A courteous truth-seeker for news article text.</p>
+
+<ul class="plain facts">
+  {% if byo.repo_url %}<li><span class="label">Repository</span> <a href="{{ byo.repo_url }}">{{ byo.repo_url | replace("https://", "") }}</a></li>{% endif %}
+  {% if byo.license %}<li><span class="label">Licence</span> {{ byo.license }}</li>{% endif %}
+  {% if byo.version %}<li><span class="label">Version</span> {{ byo.version }}</li>{% endif %}
+  {% if byo.release %}<li><span class="label">Latest release</span> {{ byo.release.tag }}{% if byo.release.date %} ({{ byo.release.date }}){% endif %}</li>{% endif %}
+  {% if byo.latest_commit_date %}<li><span class="label">Latest commit</span> {{ byo.latest_commit_date }}</li>{% endif %}
+</ul>
+
+<div class="prose">{{ byo_html | safe }}</div>
+{% endblock %}

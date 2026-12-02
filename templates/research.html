@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ref %}
+{% block main %}
+<h1>Research</h1>
+
+<section>
+  <h2>Interests</h2>
+  <p>{{ interests.summary }}</p>
+  <ul>
+    {% for t in interests.themes %}<li>{{ t }}</li>{% endfor %}
+  </ul>
+  <p><span class="label">Theory</span> {{ interests.theory }}</p>
+  <p><span class="label">Methods</span> {{ interests.methods }}</p>
+  {% if tags %}
+  <p><span class="label">Currently engaging with</span> {{ tags | join(", ") }}</p>
+  {% endif %}
+</section>
+
+<section>
+  <h2>{{ interests.project.name }}</h2>
+  <p>{{ interests.project.text }}</p>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  {% for g in pubs %}
+  <h3>{{ g.heading }}</h3>
+  {% for i in g["items"] %}{{ ref(i) }}{% endfor %}
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Presentations</h2>
+  {% for p in interests.presentations %}
+  <div class="row"><div class="when">{{ p.year }}</div><div class="what"><p>{{ p.text }}</p></div></div>
+  {% endfor %}
+</section>
+
+{% if interests.in_progress %}
+<section>
+  <h2>In progress</h2>
+  <ul>{% for p in interests.in_progress %}<li>{{ p }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}
